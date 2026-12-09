@@ -146,3 +146,9 @@ body { background-image: none; }
  .setup-page .major-card { min-height: 94px; }
  .setup-page .section-title { margin: 16px 0 12px; }
 }
+
+/* Plan first, then choose activities. */
+.simple-workspace .planner > .plan-sheet { margin: 0 0 22px; padding: 0 0 20px; border-top: 0; border-bottom: 1px solid #e2e6d9; }
+.simple-workspace .plan-sheet-heading > span { font-size: 17px; font-weight: 600; color: var(--ink, #294b3c); }
+.simple-workspace .plan-sheet-heading > span .icon { width: 18px; height: 18px; }
+.simple-workspace .plan-sheet-heading b { font-size: 12px; }
